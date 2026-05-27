@@ -1,0 +1,1049 @@
+{
+  "_comment": "Source : airfrance_data.txt + emirates_data.txt — Mai 2026. Tarifs indicatifs.",
+  "airlines": [
+    {
+      "id": "air-france",
+      "name": "Air France",
+      "iata": "AF",
+      "_rules": "Système PIÈCES. Excédent poids = aéroport uniquement. Brackets 50/100/150€ pour Economy/PremiumEco. Business/Première = limite 32kg = max physique, aucun excédent poids possible.",
+      "zones": [
+        {
+          "id": "france-europe",
+          "name": "France / Europe",
+          "loyaltySystem": "piece",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "EUR", "symbol": "€", "minRate": 40, "maxRate": 300, "airportOnly": true, "label": "Comptoir Bagages hors format" },
+          "classes": [
+            {
+              "id": "economy-light",
+              "name": "Economy Light",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 55, "airportRate": 80 },
+                "note": "Excédent poids : aéroport uniquement — achat en ligne non disponible"
+              }
+            },
+            {
+              "id": "economy",
+              "name": "Economy",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 55, "airportRate": 80 },
+                "note": "Excédent poids : aéroport uniquement — achat en ligne non disponible"
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 55, "airportRate": 80 },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "business-light",
+              "name": "Business Light",
+              "allowance": { "pieces": 1, "totalWeightKg": 32, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 55, "airportRate": 80 },
+                "note": "Limite par pièce = max physique (32 kg). Aucun excédent poids applicable."
+              }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 55, "airportRate": 80 },
+                "note": "Limite par pièce = max physique (32 kg). Aucun excédent poids applicable."
+              }
+            },
+            {
+              "id": "premiere",
+              "name": "La Première",
+              "allowance": { "pieces": 3, "totalWeightKg": 96, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 55, "airportRate": 80 },
+                "note": "Limite par pièce = max physique (32 kg). Aucun excédent poids applicable."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dom-tom",
+          "name": "DOM-TOM",
+          "loyaltySystem": "piece",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "EUR", "symbol": "€", "minRate": 40, "maxRate": 300, "airportOnly": true, "label": "Comptoir Bagages hors format" },
+          "classes": [
+            {
+              "id": "economy-light",
+              "name": "Economy Light",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "airportRate": 120 },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "economy",
+              "name": "Economy",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "airportRate": 120 },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "airportRate": 120 },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "business-light",
+              "name": "Business Light",
+              "allowance": { "pieces": 1, "totalWeightKg": 32, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "airportRate": 120 } }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "airportRate": 120 } }
+            },
+            {
+              "id": "premiere",
+              "name": "La Première",
+              "allowance": { "pieces": 3, "totalWeightKg": 96, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "airportRate": 120 } }
+            }
+          ]
+        },
+        {
+          "id": "moyen-orient-afrique-asie",
+          "name": "Moyen-Orient / Afrique / Asie",
+          "loyaltySystem": "piece",
+          "_note": "Fourchette large : tarif varie selon la destination exacte",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "EUR", "symbol": "€", "minRate": 40, "maxRate": 300, "airportOnly": true, "label": "Comptoir Bagages hors format" },
+          "classes": [
+            {
+              "id": "economy-light",
+              "name": "Economy Light",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "onlineRateMax": 390, "airportRate": 120, "airportRateMax": 500, "note": "Varie selon la destination" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "economy",
+              "name": "Economy",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "onlineRateMax": 390, "airportRate": 120, "airportRateMax": 500, "note": "Varie selon la destination" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "onlineRateMax": 390, "airportRate": 120, "airportRateMax": 500, "note": "Varie selon la destination" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "business-light",
+              "name": "Business Light",
+              "allowance": { "pieces": 1, "totalWeightKg": 32, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "onlineRateMax": 390, "airportRate": 120, "airportRateMax": 500 } }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "onlineRateMax": 390, "airportRate": 120, "airportRateMax": 500 } }
+            },
+            {
+              "id": "premiere",
+              "name": "La Première",
+              "allowance": { "pieces": 3, "totalWeightKg": 96, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 90, "onlineRateMax": 390, "airportRate": 120, "airportRateMax": 500 } }
+            }
+          ]
+        },
+        {
+          "id": "usa-canada",
+          "name": "USA / Canada",
+          "loyaltySystem": "piece",
+          "_note": "Pas de remise en ligne garantie. Tarifs similaires online/aéroport.",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "EUR", "symbol": "€", "minRate": 40, "maxRate": 300, "airportOnly": true, "label": "Comptoir Bagages hors format" },
+          "classes": [
+            {
+              "id": "economy-light",
+              "name": "Economy Light",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285, "note": "Pas de remise en ligne" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "economy",
+              "name": "Economy",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285, "note": "Pas de remise en ligne" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285, "note": "Pas de remise en ligne" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "business-light",
+              "name": "Business Light",
+              "allowance": { "pieces": 1, "totalWeightKg": 32, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 } }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 } }
+            },
+            {
+              "id": "premiere",
+              "name": "La Première",
+              "allowance": { "pieces": 3, "totalWeightKg": 96, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 } }
+            }
+          ]
+        },
+        {
+          "id": "amerique-sud",
+          "name": "Amérique du Sud",
+          "loyaltySystem": "piece",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "EUR", "symbol": "€", "minRate": 40, "maxRate": 300, "airportOnly": true, "label": "Comptoir Bagages hors format" },
+          "classes": [
+            {
+              "id": "economy-light",
+              "name": "Economy Light",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 200, "airportRate": 285, "note": "Pas de remise en ligne" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "economy",
+              "name": "Economy",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 200, "airportRate": 285, "note": "Pas de remise en ligne" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "brackets", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "weightBrackets": [
+                  { "fromKg": 24, "toKg": 26, "airportRate": 50 },
+                  { "fromKg": 27, "toKg": 29, "airportRate": 100 },
+                  { "fromKg": 30, "toKg": 32, "airportRate": 150 }
+                ],
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 200, "airportRate": 285, "note": "Pas de remise en ligne" },
+                "note": "Excédent poids : aéroport uniquement"
+              }
+            },
+            {
+              "id": "business-light",
+              "name": "Business Light",
+              "allowance": { "pieces": 1, "totalWeightKg": 32, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 200, "airportRate": 285 } }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 200, "airportRate": 285 } }
+            },
+            {
+              "id": "premiere",
+              "name": "La Première",
+              "allowance": { "pieces": 3, "totalWeightKg": 96, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false, "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 200, "airportRate": 285 } }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emirates",
+      "name": "Emirates",
+      "iata": "EK",
+      "_rules": "Deux systèmes : Weight Concept (poids total cumulé, hors Amériques/Afrique) et Piece Concept (nombre de pièces, Amériques+Afrique). Bonus Skywards diffèrent selon le système.",
+      "zones": [
+        {
+          "id": "weight-concept",
+          "name": "Europe / Asie / Océanie (Weight Concept)",
+          "loyaltySystem": "weight",
+          "_note": "Poids total cumulé. Autant de bagages que voulu. Max 32 kg/pièce. Excédent par tranches 5 kg. Surdimensionnement à partir de 150 cm.",
+          "oversizeFee": { "startCm": 150, "maxCm": 300, "currency": "USD", "symbol": "$", "minRate": 75, "maxRate": 250, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy-special",
+              "name": "Economy Special",
+              "allowance": { "pieces": 15, "totalWeightKg": 20, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "per5kg", "currency": "USD", "symbol": "$", "canBuyOnline": true,
+                "per5kgOnlineMin": 30, "per5kgOnlineMax": 100,
+                "per5kgAirportMin": 75, "per5kgAirportMax": 250,
+                "purchaseDeadlineHours": 4,
+                "note": "Achat en ligne jusqu'à 4h avant le départ. Tarif varie selon la route."
+              }
+            },
+            {
+              "id": "economy-saver",
+              "name": "Economy Saver",
+              "allowance": { "pieces": 15, "totalWeightKg": 25, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "per5kg", "currency": "USD", "symbol": "$", "canBuyOnline": true,
+                "per5kgOnlineMin": 30, "per5kgOnlineMax": 100,
+                "per5kgAirportMin": 75, "per5kgAirportMax": 250,
+                "purchaseDeadlineHours": 4
+              }
+            },
+            {
+              "id": "economy-flex",
+              "name": "Economy Flex",
+              "allowance": { "pieces": 15, "totalWeightKg": 30, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "per5kg", "currency": "USD", "symbol": "$", "canBuyOnline": true,
+                "per5kgOnlineMin": 30, "per5kgOnlineMax": 100,
+                "per5kgAirportMin": 75, "per5kgAirportMax": 250,
+                "purchaseDeadlineHours": 4
+              }
+            },
+            {
+              "id": "economy-flexplus",
+              "name": "Economy Flex+",
+              "allowance": { "pieces": 15, "totalWeightKg": 35, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "per5kg", "currency": "USD", "symbol": "$", "canBuyOnline": true,
+                "per5kgOnlineMin": 30, "per5kgOnlineMax": 100,
+                "per5kgAirportMin": 75, "per5kgAirportMax": 250,
+                "purchaseDeadlineHours": 4
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 15, "totalWeightKg": 35, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "per5kg", "currency": "USD", "symbol": "$", "canBuyOnline": true,
+                "per5kgOnlineMin": 30, "per5kgOnlineMax": 100,
+                "per5kgAirportMin": 75, "per5kgAirportMax": 250,
+                "purchaseDeadlineHours": 4
+              }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 15, "totalWeightKg": 40, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "per5kg", "currency": "USD", "symbol": "$", "canBuyOnline": true,
+                "per5kgOnlineMin": 30, "per5kgOnlineMax": 100,
+                "per5kgAirportMin": 75, "per5kgAirportMax": 250,
+                "purchaseDeadlineHours": 4
+              }
+            },
+            {
+              "id": "first",
+              "name": "First",
+              "allowance": { "pieces": 15, "totalWeightKg": 50, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "per5kg", "currency": "USD", "symbol": "$", "canBuyOnline": true,
+                "per5kgOnlineMin": 30, "per5kgOnlineMax": 100,
+                "per5kgAirportMin": 75, "per5kgAirportMax": 250,
+                "purchaseDeadlineHours": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "piece-concept",
+          "name": "Amériques / Afrique (Piece Concept)",
+          "loyaltySystem": "piece",
+          "_note": "Nombre de pièces limité. Max 23 kg/pièce Economy, 32 kg/pièce Business/First. Surdimensionnement à partir de 150 cm.",
+          "oversizeFee": { "startCm": 150, "maxCm": 300, "currency": "USD", "symbol": "$", "minRate": 75, "maxRate": 250, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy",
+              "name": "Economy",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "airportRate": 75,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 100, "airportRate": 200, "airportRateMax": 225, "note": "1ère pièce en plus. 2ème/3ème pièce : ~160$ en ligne / ~200$ aéroport." },
+                "note": "Surpoids par pièce (23-32 kg) : ~75$ aéroport"
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "airportRate": 75,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 100, "airportRate": 200, "airportRateMax": 225 },
+                "note": "Surpoids par pièce (23-32 kg) : ~75$ aéroport"
+              }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "none", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": false, "airportRate": 200, "airportRateMax": 225 },
+                "note": "Limite 32 kg = max physique. Excédent poids non applicable."
+              }
+            },
+            {
+              "id": "first",
+              "name": "First",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 150 },
+              "excessFee": {
+                "type": "none", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": false, "airportRate": 200, "airportRateMax": 225 },
+                "note": "Limite 32 kg = max physique. Excédent poids non applicable."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turkish-airlines",
+      "name": "Turkish Airlines",
+      "iata": "TK",
+      "_rules": "Mixte : Weight Concept (Europe/MO/Asie/Afrique) ou Piece Concept (USA/Canada/Japon/AmSud). Bonus Miles&Smiles = pièces supplémentaires.",
+      "zones": [
+        {
+          "id": "weight-concept",
+          "name": "Europe / Moyen-Orient / Asie (Weight Concept)",
+          "loyaltySystem": "weight",
+          "_note": "Poids total cumulé. Max 32 kg/pièce physique. Excédent au kilo.",
+          "oversizeFee": { "startCm": 158, "maxCm": 292, "currency": "USD", "symbol": "$", "minRate": 50, "maxRate": 150, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy-ecofly",
+              "name": "Economy EcoFly",
+              "allowance": { "pieces": 15, "totalWeightKg": 20, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 292, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 7, "perKgOnlineMax": 19, "perKgAirportMin": 10, "perKgAirportMax": 32, "purchaseDeadlineHours": 2 }
+            },
+            {
+              "id": "economy-extrafly",
+              "name": "Economy ExtraFly",
+              "allowance": { "pieces": 15, "totalWeightKg": 25, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 292, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 7, "perKgOnlineMax": 19, "perKgAirportMin": 10, "perKgAirportMax": 32, "purchaseDeadlineHours": 2 }
+            },
+            {
+              "id": "economy-primefly",
+              "name": "Economy PrimeFly",
+              "allowance": { "pieces": 15, "totalWeightKg": 30, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 292, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 7, "perKgOnlineMax": 19, "perKgAirportMin": 10, "perKgAirportMax": 32, "purchaseDeadlineHours": 2 }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 15, "totalWeightKg": 30, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 292, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 7, "perKgOnlineMax": 19, "perKgAirportMin": 10, "perKgAirportMax": 32, "purchaseDeadlineHours": 2 }
+            }
+          ]
+        },
+        {
+          "id": "piece-concept",
+          "name": "USA / Canada / Japon / Amérique du Sud (Piece Concept)",
+          "loyaltySystem": "piece",
+          "_note": "Nombre de pièces limité. Max 23 kg Economy, 32 kg Business.",
+          "oversizeFee": { "startCm": 158, "maxCm": 292, "currency": "USD", "symbol": "$", "minRate": 50, "maxRate": 150, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy-ecofly",
+              "name": "Economy EcoFly",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 292, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 150, "airportRate": 150, "airportRateMax": 200 }
+              }
+            },
+            {
+              "id": "economy-extrafly",
+              "name": "Economy ExtraFly",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 292, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "airportRate": 50, "airportRateMax": 75,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 150, "airportRate": 150, "airportRateMax": 200 }
+              }
+            },
+            {
+              "id": "economy-primefly",
+              "name": "Economy PrimeFly",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 292, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "airportRate": 50, "airportRateMax": 75,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 150, "airportRate": 150, "airportRateMax": 200 }
+              }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 292, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 100, "onlineRateMax": 150, "airportRate": 150, "airportRateMax": 200 }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qatar-airways",
+      "name": "Qatar Airways",
+      "iata": "QR",
+      "_rules": "Mixte : Weight Concept (Europe/MO/Asie/Australie) ou Piece Concept (Amériques/Afrique). Bonus Privilege Club zone-aware.",
+      "zones": [
+        {
+          "id": "weight-concept",
+          "name": "Europe / Asie / Australie (Weight Concept)",
+          "loyaltySystem": "weight",
+          "_note": "Poids total cumulé. Max 32 kg/pièce. Excédent au kilo. Remise en ligne jusqu'à 70%.",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "USD", "symbol": "$", "minRate": 75, "maxRate": 250, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy-lite",
+              "name": "Economy Lite",
+              "allowance": { "pieces": 15, "totalWeightKg": 20, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 15, "perKgOnlineMax": 30, "perKgAirportMin": 20, "perKgAirportMax": 110, "purchaseDeadlineHours": 6 }
+            },
+            {
+              "id": "economy-classic",
+              "name": "Economy Classic",
+              "allowance": { "pieces": 15, "totalWeightKg": 23, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 15, "perKgOnlineMax": 30, "perKgAirportMin": 20, "perKgAirportMax": 110, "purchaseDeadlineHours": 6 }
+            },
+            {
+              "id": "economy-comfort",
+              "name": "Economy Comfort",
+              "allowance": { "pieces": 15, "totalWeightKg": 30, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 15, "perKgOnlineMax": 30, "perKgAirportMin": 20, "perKgAirportMax": 110, "purchaseDeadlineHours": 6 }
+            },
+            {
+              "id": "economy-delight",
+              "name": "Economy Delight",
+              "allowance": { "pieces": 15, "totalWeightKg": 35, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 15, "perKgOnlineMax": 30, "perKgAirportMin": 20, "perKgAirportMax": 110, "purchaseDeadlineHours": 6 }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 15, "totalWeightKg": 40, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 15, "perKgOnlineMax": 30, "perKgAirportMin": 20, "perKgAirportMax": 110, "purchaseDeadlineHours": 6 }
+            },
+            {
+              "id": "first",
+              "name": "First",
+              "allowance": { "pieces": 15, "totalWeightKg": 50, "maxWeightPerPieceKg": null, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": { "type": "perKg", "currency": "USD", "symbol": "$", "canBuyOnline": true, "perKgOnlineMin": 15, "perKgOnlineMax": 30, "perKgAirportMin": 20, "perKgAirportMax": 110, "purchaseDeadlineHours": 6 }
+            }
+          ]
+        },
+        {
+          "id": "piece-concept",
+          "name": "Amériques / Afrique (Piece Concept)",
+          "loyaltySystem": "piece",
+          "_note": "Nombre de pièces limité. Max 23 kg Economy, 32 kg Business/First.",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "USD", "symbol": "$", "minRate": 75, "maxRate": 250, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy-lite",
+              "name": "Economy Lite",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "airportRate": 75,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 200, "airportRate": 255 }
+              }
+            },
+            {
+              "id": "economy-classic",
+              "name": "Economy Classic",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "airportRate": 75,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 200, "airportRate": 255 }
+              }
+            },
+            {
+              "id": "economy-comfort",
+              "name": "Economy Comfort",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "airportRate": 75,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 200, "airportRate": 255 }
+              }
+            },
+            {
+              "id": "economy-delight",
+              "name": "Economy Delight",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "airportRate": 75,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 200, "airportRate": 255 }
+              }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 200, "airportRate": 255 }
+              }
+            },
+            {
+              "id": "first",
+              "name": "First",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "USD", "symbol": "$", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "USD", "symbol": "$", "canBuyOnline": true, "onlineRate": 200, "airportRate": 255 }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transavia",
+      "name": "Transavia",
+      "iata": "TO",
+      "_rules": "Low-cost filiale AF-KLM. Aucun bagage soute inclus dans le tarif de base. Tout bagage acheté séparément.",
+      "zones": [
+        {
+          "id": "europe-mediterranee",
+          "name": "Europe / Méditerranée",
+          "loyaltySystem": "piece",
+          "classes": [
+            {
+              "id": "sans-bagage",
+              "name": "Sans bagage soute",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 165, "oversizeFeeStartCm": 165 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 12, "onlineRateMax": 50, "airportRate": 48, "airportRateMax": 55 },
+                "note": "Aucun bagage inclus. Achat obligatoire avant l'enregistrement."
+              }
+            },
+            {
+              "id": "bagage-23kg",
+              "name": "Bagage 23 kg (acheté)",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 165, "oversizeFeeStartCm": 165 },
+              "excessFee": {
+                "type": "per5kg", "currency": "EUR", "symbol": "€", "canBuyOnline": true,
+                "per5kgOnlineMin": 12, "per5kgOnlineMax": 15,
+                "per5kgAirportMin": 15, "per5kgAirportMax": 15,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 12, "onlineRateMax": 50, "airportRate": 48, "airportRateMax": 55 }
+              }
+            },
+            {
+              "id": "bagage-30kg",
+              "name": "Bagage 30 kg (acheté)",
+              "allowance": { "pieces": 1, "totalWeightKg": 30, "maxWeightPerPieceKg": 30, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 165, "oversizeFeeStartCm": 165 },
+              "excessFee": {
+                "type": "per5kg", "currency": "EUR", "symbol": "€", "canBuyOnline": true,
+                "per5kgOnlineMin": 12, "per5kgOnlineMax": 15,
+                "per5kgAirportMin": 15, "per5kgAirportMax": 15,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 12, "onlineRateMax": 50, "airportRate": 48, "airportRateMax": 55 }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "british-airways",
+      "name": "British Airways",
+      "iata": "BA",
+      "_rules": "Piece Concept sur toutes routes. Overweight 23-32 kg : frais par pièce (achat en ligne possible).",
+      "zones": [
+        {
+          "id": "global",
+          "name": "Toutes destinations",
+          "loyaltySystem": "piece",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "EUR", "symbol": "€", "minRate": 65, "maxRate": 200, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy-hbo",
+              "name": "Hand Baggage Only",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 65, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 }
+              }
+            },
+            {
+              "id": "economy-basic",
+              "name": "Economy Basic",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 65, "airportRate": 100,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 65, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 }
+              }
+            },
+            {
+              "id": "economy-standard",
+              "name": "Economy Standard",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 65, "airportRate": 100,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 65, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 }
+              }
+            },
+            {
+              "id": "economy-flex",
+              "name": "Economy Fully Flexible",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 65, "airportRate": 100,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 65, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 }
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 65, "airportRate": 100,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 65, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 }
+              }
+            },
+            {
+              "id": "business-europe",
+              "name": "Business (Europe)",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 65, "airportRate": 100,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 65, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 }
+              }
+            },
+            {
+              "id": "business-longhaul",
+              "name": "Business Long-haul",
+              "allowance": { "pieces": 3, "totalWeightKg": 96, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 65, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 }
+              }
+            },
+            {
+              "id": "first",
+              "name": "First",
+              "allowance": { "pieces": 3, "totalWeightKg": 96, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 65, "onlineRateMax": 200, "airportRate": 100, "airportRateMax": 285 }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iberia",
+      "name": "Iberia",
+      "iata": "IB",
+      "_rules": "Piece Concept sur toutes routes. Overweight 23-32 kg : forfait par pièce. Bonus Iberia Plus = pièces supplémentaires.",
+      "zones": [
+        {
+          "id": "global",
+          "name": "Toutes destinations",
+          "loyaltySystem": "piece",
+          "oversizeFee": { "startCm": 158, "maxCm": 300, "currency": "EUR", "symbol": "€", "minRate": 40, "maxRate": 150, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy-basic",
+              "name": "Economy Basic",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 13, "onlineRateMax": 80, "airportRate": 35, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "economy-standard",
+              "name": "Economy Standard",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 50, "onlineRateMax": 75, "airportRate": 75,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 13, "onlineRateMax": 80, "airportRate": 35, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "economy-flex",
+              "name": "Economy Flex",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 50, "onlineRateMax": 75, "airportRate": 75,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 13, "onlineRateMax": 80, "airportRate": 35, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 50, "onlineRateMax": 75, "airportRate": 75,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 13, "onlineRateMax": 80, "airportRate": 35, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 300, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 13, "onlineRateMax": 80, "airportRate": 35, "airportRateMax": 150 }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lufthansa",
+      "name": "Lufthansa",
+      "iata": "LH",
+      "_rules": "Piece Concept sur toutes routes. Fourchette Europe/Intercontinental combinée. Bonus Miles & More = pièces supplémentaires.",
+      "zones": [
+        {
+          "id": "global",
+          "name": "Toutes destinations",
+          "loyaltySystem": "piece",
+          "oversizeFee": { "startCm": 158, "maxCm": 315, "currency": "EUR", "symbol": "€", "minRate": 50, "maxRate": 150, "airportOnly": false },
+          "classes": [
+            {
+              "id": "economy-light",
+              "name": "Economy Light",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 315, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 15, "onlineRateMax": 100, "airportRate": 20, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "economy-classic",
+              "name": "Economy Classic",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 315, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 40, "onlineRateMax": 80, "airportRate": 50, "airportRateMax": 100,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 15, "onlineRateMax": 100, "airportRate": 20, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "economy-flex",
+              "name": "Economy Flex",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 315, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 40, "onlineRateMax": 80, "airportRate": 50, "airportRateMax": 100,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 15, "onlineRateMax": 100, "airportRate": 20, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "premium-economy",
+              "name": "Premium Economy",
+              "allowance": { "pieces": 2, "totalWeightKg": 46, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 315, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "perPieceOverweight", "currency": "EUR", "symbol": "€",
+                "canBuyOnline": true, "onlineRate": 40, "onlineRateMax": 80, "airportRate": 50, "airportRateMax": 100,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 15, "onlineRateMax": 100, "airportRate": 20, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "business",
+              "name": "Business",
+              "allowance": { "pieces": 2, "totalWeightKg": 64, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 315, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 15, "onlineRateMax": 100, "airportRate": 20, "airportRateMax": 150 }
+              }
+            },
+            {
+              "id": "first",
+              "name": "First",
+              "allowance": { "pieces": 3, "totalWeightKg": 96, "maxWeightPerPieceKg": 32, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 315, "oversizeFeeStartCm": 158 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 15, "onlineRateMax": 100, "airportRate": 20, "airportRateMax": 150 }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "easyjet",
+      "name": "EasyJet",
+      "iata": "U2",
+      "_rules": "Low-cost européen. Aucun bagage soute dans le tarif standard. Tout payant. Tarif aéroport très élevé.",
+      "zones": [
+        {
+          "id": "europe",
+          "name": "Europe",
+          "loyaltySystem": "piece",
+          "classes": [
+            {
+              "id": "standard",
+              "name": "Standard (sans bagage)",
+              "allowance": { "pieces": 0, "totalWeightKg": 0, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 275, "oversizeFeeStartCm": 275 },
+              "excessFee": {
+                "type": "none", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 13, "onlineRateMax": 35, "airportRate": 48, "airportRateMax": 55 },
+                "note": "Achat en ligne (à la réservation) : 13-19€. Post-réservation en ligne : 20-35€. Aéroport : 48-55€ (très cher)."
+              }
+            },
+            {
+              "id": "plus-flexi",
+              "name": "Plus / Flexi (1 bagage inclus)",
+              "allowance": { "pieces": 1, "totalWeightKg": 23, "maxWeightPerPieceKg": 23, "maxPerPieceAbsoluteKg": 32, "maxLinearCm": 275, "oversizeFeeStartCm": 275 },
+              "excessFee": {
+                "type": "perKg", "currency": "EUR", "symbol": "€", "canBuyOnline": false,
+                "perKgAirportMin": 12, "perKgAirportMax": 12,
+                "extraPieceFee": { "currency": "EUR", "symbol": "€", "canBuyOnline": true, "onlineRate": 13, "onlineRateMax": 35, "airportRate": 48, "airportRateMax": 55 },
+                "note": "Surpoids payé au kilo à l'aéroport. Recommandé : acheter un bagage supplémentaire en ligne."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
